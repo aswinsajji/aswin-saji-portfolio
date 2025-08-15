@@ -1,0 +1,260 @@
+/* Basic Styles */
+html {
+  font-size: 100%;
+}
+
+body {
+  font-size: 16px;
+  font-family: "Open Sans", Helvetica, Arial, sans-serif;
+  color: #666666;
+  padding: 0;
+  background-color: #f9fafb; /* Light gray background for contrast */
+}
+
+/* Spacing and Layout */
+.topspace {
+  margin-top: 40px;
+}
+
+.container {
+  max-width: 1080px;
+}
+
+/* Navigation in Header */
+.navbar {
+  border-width: 1px 0;
+  border-radius: 0;
+  background-clip: padding-box;
+  width: 100%;
+  background-color: #1e3a8a; /* Dark blue for tech feel */
+  border-color: #1e3a8a;
+}
+
+.navbar.stick {
+  position: fixed;
+  top: 0;
+  left: 0;
+  opacity: 0.95;
+}
+
+.navbar-collapse {
+  border-radius: 0;
+  background-clip: padding-box;
+  font-family: "Open Sans", Helvetica, Arial, sans-serif;
+  font-weight: 300;
+  text-transform: uppercase;
+}
+
+.navbar-collapse .navbar-nav {
+  float: none;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.navbar-collapse .navbar-nav > li {
+  float: none;
+  display: inline-block;
+}
+
+.navbar-collapse .navbar-nav > li > a {
+  padding: 20px 30px;
+  color: #ffffff; /* White text for contrast */
+}
+
+.navbar-collapse .navbar-nav > li > a:hover,
+.navbar-collapse .navbar-nav > li > a:focus {
+  color: #dbeafe; /* Light blue hover */
+  background-color: #1e3a8a;
+}
+
+.dropdown ul.dropdown-menu {
+  top: 85%;
+  text-align: left;
+  background-color: #1e3a8a;
+}
+
+.dropdown ul.dropdown-menu > li > a {
+  padding: 5px 30px;
+  color: #ffffff;
+}
+
+.dropdown ul.dropdown-menu > li > a:hover,
+.dropdown ul.dropdown-menu > li > a:focus {
+  color: #dbeafe;
+  background-color: #1e3a8a;
+}
+
+/* Header */
+#head {
+  background: linear-gradient(135deg, #1e3a8a, #4c51bf); /* Gradient for modern look */
+  color: #ffffff;
+  padding: 40px 0 45px 0;
+}
+
+#head img.img-circle {
+  display: block;
+  width: 160px;
+  height: 160px;
+  overflow: hidden;
+  border: 10px solid rgba(219, 234, 254, 0.3); /* Light blue border */
+  margin: 0 auto;
+  transition: transform 0.3s ease;
+}
+
+#head img.img-circle:hover {
+  transform: scale(1.1); /* Zoom effect on hover */
+}
+
+#head .title {
+  font-family: "Alice", Georgia, serif;
+  font-size: 52px;
+  color: #ffffff;
+  margin-top: 15px;
+}
+
+#head .tagline {
+  display: block;
+  font-size: 16px;
+  line-height: 1.3em;
+  color: #dbeafe;
+  margin: 10px 0 0;
+}
+
+/* Technical Skills */
+.technical-skills-list {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.technical-skills-list li {
+  margin-bottom: 15px;
+  font-size: 1rem;
+  color: #333333;
+}
+
+.technical-skills-list li strong {
+  color: #1e3a8a;
+}
+
+/* Sections */
+.post {
+  margin-bottom: 40px;
+}
+
+.entry-header h1.entry-title {
+  font-size: 28px;
+  color: #1e3a8a;
+  border-bottom: 2px solid #4c51bf;
+  padding-bottom: 10px;
+}
+
+.entry-content h3 {
+  font-size: 20px;
+  color: #333333;
+  margin-top: 20px;
+}
+
+.entry-content ul {
+  padding-left: 20px;
+}
+
+.entry-content ul li {
+  margin-bottom: 10px;
+  color: #454545;
+}
+
+/* Footer */
+#footer {
+  background: linear-gradient(135deg, #1e3a8a, #4c51bf);
+  padding: 50px 0;
+  font-size: 14px;
+  color: #ffffff;
+  text-align: center;
+}
+
+#footer a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+#footer a:hover {
+  color: #dbeafe;
+}
+
+#footer h3.widget-title {
+  font-size: 18px;
+  text-transform: uppercase;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+#underfooter {
+  background: #1e3a8a;
+  padding: 20px 0;
+  color: #dbeafe;
+  font-size: 12px;
+}
+
+#underfooter a {
+  color: #dbeafe;
+}
+
+#underfooter a:hover {
+  color: #ffffff;
+}
+
+#underfooter p {
+  margin: 0;
+}
+
+.follow-me-icons {
+  font-size: 30px;
+  margin-top: 15px;
+}
+
+.follow-me-icons i {
+  margin: 0 15px;
+  color: #ffffff;
+}
+
+.follow-me-icons i:hover {
+  color: #dbeafe;
+}
+
+/* Typography */
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Alice", Georgia, serif;
+  font-weight: 400;
+  color: #333333;
+}
+
+p, ul, ol, a, .navbar-nav > li > a {
+  font-family: "Open Sans", Helvetica, Arial, sans-serif;
+  color: #454545;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  #head .title {
+    font-size: 36px;
+  }
+  #head img.img-circle {
+    width: 120px;
+    height: 120px;
+  }
+  .navbar-collapse .navbar-nav > li > a {
+    padding: 10px 15px;
+  }
+  .entry-header h1.entry-title {
+    font-size: 24px;
+  }
+  .entry-content h3 {
+    font-size: 18px;
+  }
+}
+
+@media (min-width: 1200px) {
+  .container {
+    max-width: 1080px;
+  }
+}

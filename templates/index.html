@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aswin Saji - Portfolio">
+    <meta name="author" content="Aswin Saji">
+
+    <title>Aswin Saji - Portfolio</title>
+
+    <link rel="shortcut icon" href="{{ url_for('static', filename='images/gt_favicon.png') }}">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Alice&family=Open+Sans:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <!-- Bootstrap -->
+    <link href="http://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap.no-icons.min.css" rel="stylesheet">
+    <!-- Icon font -->
+    <link href="http://netdna.bootstrapcdn.com/font-awesome/4.0.3/css/font-awesome.css" rel="stylesheet">
+    <!-- Custom styles -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+
+    <!--[if lt IE 9]> <script src="{{ url_for('static', filename='js/html5shiv.js') }}"></script> <![endif]-->
+</head>
+<body>
+
+<header id="header">
+    <div id="head" class="parallax" parallax-speed="1">
+        <h1 id="logo" class="text-center">
+            <img class="img-circle" src="{{ url_for('static', filename='images/yourpic.jpg') }}" alt="Aswin Saji">
+            <span class="title">Aswin Saji</span>
+            <span class="tagline">Data-driven and AI-focused Postgraduate Student</span>
+        </h1>
+    </div>
+
+    <nav class="navbar navbar-default navbar-sticky">
+        <div class="container-fluid">
+            <div class="navbar-header">
+                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
+                    <span class="sr-only">Toggle navigation</span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                    <span class="icon-bar"></span>
+                </button>
+            </div>
+
+            <div class="navbar-collapse collapse">
+                <ul class="nav navbar-nav">
+                    <li class="active"><a href="#">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#technical-skills">Technical Skills</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#certifications">Certifications</a></li>
+                </ul>
+            </div><!--/.nav-collapse -->
+        </div>
+    </nav>
+</header>
+
+<main id="main">
+    <div class="container">
+        <div class="row topspace">
+            <div class="col-sm-8 col-sm-offset-2">
+
+                <section id="about" class="post">
+                    <header class="entry-header">
+                        <h1 class="entry-title">About Me</h1>
+                    </header>
+                    <div class="entry-content">
+                        <p>Data-driven and AI-focused postgraduate student with hands-on experience in statistical analysis, data visualization, and applied machine learning. Adept at turning raw data into strategic insights and developing intelligent solutions that support automation, prediction, and business innovation. Eager to contribute to impactful projects at the intersection of analytics and AI.</p>
+                    </div>
+                </section><!-- #about -->
+
+                <section id="technical-skills" class="post">
+                    <header class="entry-header">
+                        <h1 class="entry-title">Technical Skills</h1>
+                    </header>
+                    <div class="entry-content">
+                        <ul class="technical-skills-list">
+                            <li><strong>Tools & Software:</strong> Tableau, R Studio, Power BI, Adobe Photoshop, PowerPoint, Python, SQL, TensorFlow, scikit-learn, YOLOv5, React, Flask API</li>
+                            <li><strong>Techniques:</strong> Machine Learning, Deep Learning, Data Analytics, Statistical Predictive Modelling, Data Visualization, Hyperparameter Tuning, Natural Language Processing, Project Management</li>
+                            <li><strong>Soft Skills:</strong> Leadership & Team Management, Reporting & Documentation, Data-driven Decision Making, Effective Communication</li>
+                        </ul>
+                    </div>
+                </section><!-- #technical-skills -->
+
+                <section id="experience" class="post">
+                    <header class="entry-header">
+                        <h1 class="entry-title">Experience</h1>
+                    </header>
+                    <div class="entry-content">
+                        <h3>Connex Health – Data Analyst Intern, Markham, ON (Jan 2024 - Aug 2024)</h3>
+                        <ul>
+                            <li>Collaborated with stakeholders to analyze data, identify key challenges, and develop actionable recommendations.</li>
+                            <li>Documented reporting needs, queries, logic, results, and recommendations for other information systems professionals.</li>
+                            <li>Operated database management systems to analyze data and generate insights.</li>
+                            <li>Researched and recorded data requirements, collection methodologies, and data access rules.</li>
+                            <li>Collected and noted user requirements to ensure database solutions met business needs.</li>
+                        </ul>
+                    </div>
+                </section><!-- #experience -->
+
+                <section id="projects" class="post">
+                    <header class="entry-header">
+                        <h1 class="entry-title">Projects</h1>
+                    </header>
+                    <div class="entry-content">
+                        <h3>Capstone Project: Space Debris Analytics and Rocket Launch Visualization App</h3>
+                        <p>Description: Leading a project analyzing space debris to gauge its impact on satellites while developing an AI-powered app to visualize rocket launches beyond Earth. This initiative blends data analytics, machine learning, and advanced visualization to democratize space exploration.</p>
+                        <p>Tools and Techniques: Python, SQL, and relevant AI frameworks for predictive analytics and rendering; data cleaning and interactive visualization design.</p>
+
+                        <h3>Space Debris Detector</h3>
+                        <p>Description: Developed a space debris detection system using YOLOv5 for object detection in satellite imagery, enhancing space safety through real-time identification and tracking.</p>
+                        <p>Tools and Techniques: YOLOv5, Python, Machine Learning for computer vision.</p>
+
+                        <h3>ADHD Support Healthcare Chatbot - Focus Friend</h3>
+                        <p>Description: Created an AI-powered chatbot to provide support for individuals with ADHD, offering personalized advice, reminders, and coping strategies.</p>
+                        <p>Tools and Techniques: React for frontend, Flask API for backend, Natural Language Processing for conversational AI.</p>
+
+                        <h3>Visualizing T20 World Cup 2022 Data</h3>
+                        <p>Description: Created interactive dashboards and visualizations to represent key statistics and insights from the T20 World Cup 2022.</p>
+                        <p>Tools and Techniques: Power BI, Tableau; Data Cleaning, Dashboard Design, Interactive Visualizations.</p>
+
+                        <h3>Developed a GPT Model through Grid Search</h3>
+                        <p>Description: Created a generative pre-trained transformer (GPT) model, optimizing hyperparameters using grid search for improved performance.</p>
+                        <p>Tools: Python (TensorFlow, scikit-learn). Techniques: Grid Search, Hyperparameter Tuning, Natural Language Processing.</p>
+                    </div>
+                </section><!-- #projects -->
+
+                <section id="education" class="post">
+                    <header class="entry-header">
+                        <h1 class="entry-title">Education</h1>
+                    </header>
+                    <div class="entry-content">
+                        <h3>Artificial Intelligence Analysis, Design, and Implementation, Durham College, Oshawa (Dec 2023 - Aug 2025)</h3>
+                        <p>Concentrations: Machine Learning, Deep Learning, AI Applications</p>
+                        <p>Courses: Studies in AI, Capstone, AI Algorithms, Math for AI Systems, Introduction to AI</p>
+
+                        <h3>Data Analytics for Business Decision Making, Durham College, Oshawa (Jan 2025 - Aug 2025)</h3>
+                        <p>Concentrations: Data Analytics, Business Analytics, Machine Learning</p>
+                        <p>Courses: Data Collection, Business Analysis, Project Management, Visualization, Data Analytic Tools, Statistical Predictive Modelling & Ethical Leadership</p>
+
+                        <h3>Bachelor of Science — Physics, St. Gregorios College, Kottarakara, India (University of Kerala) (June 2019 - May 2022)</h3>
+                    </div>
+                </section><!-- #education -->
+
+                <section id="certifications" class="post">
+                    <header class="entry-header">
+                        <h1 class="entry-title">Certifications</h1>
+                    </header>
+                    <div class="entry-content">
+                        <ul>
+                            <li>Python (CCSW01AV) [Jain University]</li>
+                            <li>Tableau Visualization [Tableau Software]</li>
+                        </ul>
+                    </div>
+                </section><!-- #certifications -->
+
+            </div>
+        </div> <!-- /row post -->
+    </div> <!-- /container -->
+</main>
+
+<footer id="footer" class="topspace">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6 widget">
+                <h3 class="widget-title">Contact</h3>
+                <div class="widget-body">
+                    <p>+1 (437) 733 3589<br>
+                    <a href="mailto:aswinsajji8@gmail.com">aswinsajji8@gmail.com</a></p>
+                </div>
+            </div>
+
+            <div class="col-md-6 widget">
+                <h3 class="widget-title">Follow Me</h3>
+                <div class="widget-body">
+                    <p class="follow-me-icons">
+                        <a href="https://www.linkedin.com/in/aswin-saji-005696237/" target="_blank"><i class="fa fa-linkedin"></i></a>
+                    </p>
+                </div>
+            </div>
+        </div> <!-- /row of widgets -->
+    </div>
+</footer>
+
+<footer id="underfooter">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 widget">
+                <div class="widget-body">
+                    <p class="text-right">&copy; 2025 Aswin Saji. All rights reserved.</p>
+                </div>
+            </div>
+        </div> <!-- /row of widgets -->
+    </div>
+</footer>
+
+<!-- JavaScript libs are placed at the end of the document so the pages load faster -->
+<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+<script src="http://netdna.bootstrapcdn.com/bootstrap/3.0.0/js/bootstrap.min.js"></script>
+</body>
+</html>
